@@ -6,7 +6,7 @@ By Chuang Yi
 
 ## Who it's for
 
-**Finance and banking professionals, and anyone who wants a clear picture of AI.** The series was written with banking in mind, so many examples come from banks, but the ideas and structure apply in any field. No technical background needed: minimum math, no coding.
+**Finance and banking professionals, and anyone looking for a structured way into AI.** The series was written with banking in mind, so many examples come from banks, but the ideas and structure apply in any field. No technical background needed: minimum math, no coding.
 
 ## What it's for
 
