@@ -35,6 +35,13 @@ AI now comes up in most conversations about banking, but a clear picture is hard
 
 Sessions 1–9 were first written in August 2026 and Session 10 in November 2026; all were updated through December 2026. AI moves quickly, so check the original sources before relying on specific facts or figures.
 
+## Coming next
+
+The sessions explain how AI works. Next, I'll share how it holds up in practice: real examples of building with AI, and of breaking AI agents on purpose, then fixing them. Stay tuned.
+
+> *What I cannot break, I do not understand.*
+> A twist on Richard Feynman's "What I cannot create, I do not understand."
+
 ## Disclaimer
 
 A personal work, prepared in a personal capacity on personal time and equipment, not as part of the author's employment. Based only on cited public sources and general professional knowledge; it contains no confidential or non-public information of the author's employer or any other firm, and no customer or employee data. Views are the author's own, not the employer's. For education and discussion only; not legal, regulatory or compliance advice. Prepared with AI assistance (Claude Code); reviewed and approved by the author.
