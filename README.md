@@ -13,7 +13,7 @@ By Chuang Yi
 AI now comes up in most conversations about banking, but a clear picture is hard to find. Most material covers only narrowed pieces: it urges you to adopt AI without explaining how, or teaches prompting but skips the newer advances. Media hype adds noise, and even the field's top figures disagree on the big questions. This course aims to bring clarity and direction: a sense of where things stand, and where to start. It gives you three things:
 
 - **Vocabulary:** follow any AI conversation.
-- **Judgment:** tell hype from substance. Each session looks at AI from a different angle (history, math, engineering, data, uses, risks, regulation), so your view is more complete.
+- **Judgment:** tell hype from substance. Each session looks at AI from a different angle (history, math, engineering, data, communication, uses, risks, regulation, future), so your view is more complete.
 - **A map and launchpad:** a base to keep learning on your own. Each session ends with references, and Sessions 2–10 add a short glossary.
 
 ## The sessions
@@ -21,15 +21,15 @@ AI now comes up in most conversations about banking, but a clear picture is hard
 | # | Session | What it covers | Time |
 |---|---|---|---|
 | 1 | [History: Why Now?](https://chuangyi-ai.github.io/ai-crunch-course/01-history.pdf) | How a 70-year-old idea suddenly learned to talk | 10&nbsp;min |
-| 2 | [Math: What's Happening Inside](https://chuangyi-ai.github.io/ai-crunch-course/02-math.pdf) | How a neural network learns: the intuition, and only the math you need | 12–&#8288;15&nbsp;min |
-| 3 | [Engineering: The Discipline of Choices](https://chuangyi-ai.github.io/ai-crunch-course/03-engineering.pdf) | The design choices behind a working model | 12–&#8288;15&nbsp;min |
-| 4 | [Data: Garbage In, Garbage Out](https://chuangyi-ai.github.io/ai-crunch-course/04-data.pdf) | What data a model is built on, what data you feed it, and why that's the edge | 15–&#8288;20&nbsp;min |
-| 5 | [Communication: Prompt → Context → Harness](https://chuangyi-ai.github.io/ai-crunch-course/05-communication.pdf) | Learning to communicate with AI: what to say, what to provide, what to build | 12–&#8288;15&nbsp;min |
+| 2 | [Math: What's Happening Inside](https://chuangyi-ai.github.io/ai-crunch-course/02-math.pdf) | How a neural network learns: the intuition, and only the math you need | 15–&#8288;20&nbsp;min |
+| 3 | [Engineering: The Discipline of Choices](https://chuangyi-ai.github.io/ai-crunch-course/03-engineering.pdf) | The design choices behind a working model | 15–&#8288;20&nbsp;min |
+| 4 | [Data: Garbage In, Garbage Out](https://chuangyi-ai.github.io/ai-crunch-course/04-data.pdf) | What data a model is built on, what data you feed it, and why that's the edge | 20–&#8288;25&nbsp;min |
+| 5 | [Communication: Prompt → Context → Harness](https://chuangyi-ai.github.io/ai-crunch-course/05-communication.pdf) | Learning to communicate with AI: what to say, what to provide, what to build | 15–&#8288;20&nbsp;min |
 | 6 | [Uses: AI in Finance, in Focus](https://chuangyi-ai.github.io/ai-crunch-course/06-uses.pdf) | Who the players are, and how to put AI to work | 15–&#8288;20&nbsp;min |
 | 7 | [Risks: What Goes Wrong](https://chuangyi-ai.github.io/ai-crunch-course/07-risks.pdf) | What's genuinely new, and what your bank already knows how to manage | 15–&#8288;20&nbsp;min |
-| 8 | [Regulation: The Rulebook](https://chuangyi-ai.github.io/ai-crunch-course/08-regulation.pdf) | Who's writing the rules for AI, and which ones actually bind a bank | 12–&#8288;15&nbsp;min |
+| 8 | [Regulation: The Rulebook](https://chuangyi-ai.github.io/ai-crunch-course/08-regulation.pdf) | Who's writing the rules for AI, and which ones actually bind a bank | 15–&#8288;20&nbsp;min |
 | 9 | [Future: What's Next](https://chuangyi-ai.github.io/ai-crunch-course/09-future.pdf) | What the experts argue about, where AI still falls short, and what you can count on | 15–&#8288;20&nbsp;min |
-| 10 | [Special edition: The OCC's Rulebook for Agents](https://chuangyi-ai.github.io/ai-crunch-course/10-occ-si.pdf) | What the OCC's "Super Intelligence" supervisory framework says, and where I'd push further | 20–&#8288;25&nbsp;min |
+| 10 | [Special edition: The OCC's Rulebook for Agents](https://chuangyi-ai.github.io/ai-crunch-course/10-occ-si.pdf) | What the OCC's "Super Intelligence" supervisory framework says, and where I'd push further | 25–&#8288;30&nbsp;min |
 
 **Where to start:** take them in order, from Session 1 to Session 10, whatever your role. Each session builds on the ones before it. If you're mainly here for the OCC's SI Framework, you can go straight to Session 10; it pairs well with Session 8 on regulation.
 
