@@ -10,7 +10,7 @@ By Chuang Yi
 
 ## What it's for
 
-AI now comes up in most conversations about banking, but a clear picture is hard to find. Most material covers only narrowed pieces: it urges you to adopt AI without explaining how, or teaches prompting but skips the newer advances. Media hype adds noise, and even the field's top figures disagree on the big questions. This course aims to bring clarity and direction: a sense of where things stand, and where to start. It gives you three things:
+AI now comes up in most conversations about banking, but a clear picture is hard to find. Much of the material I come across covers only narrow pieces: it urges you to adopt AI without explaining how, or teaches prompting but skips the newer advances. Media hype adds noise, and even the field's top figures disagree on the big questions. This course aims to bring clarity and direction: a sense of where things stand, and where to start. It gives you three things:
 
 - **Vocabulary:** follow any AI conversation.
 - **Judgment:** tell hype from substance. Each session looks at AI from a different angle (history, math, engineering, data, communication, uses, risks, regulation, future), so your view is more complete.
